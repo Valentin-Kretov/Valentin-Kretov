@@ -1,23 +1,24 @@
-# Валентин Кретов · Valentin A. Kretov
+# Valentin Alexandrovich Kretov · Валентин Александрович Кретов
 
-Исследую, как из трёх знаков **−, 0, +** строится геометрия связей и чему она может научить нейросеть.
+Independent researcher in discrete geometry, mathematical physics and balanced ternary computation.
 
-**[Начать с опыта](https://valentin-kretov.github.io/Kretov-Matrix-3.0/start.html) · [Вращать ячейку](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Три кутрита](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [English guide](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/guide-en.html)**
+**[K-SCSL · Самозамкнутая симплексная решётка Кретова](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice)** is my research programme on a discrete model of the universe and a next-generation Theory of Everything. I study how a local rule on 27 sites can generate geometric, spectral and dynamical constraints. [Kretov Matrix 3.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0) is the local computational core.
 
 [![Матрица Кретова 3.0 и Башня симплексов](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/raw/main/docs/cover.png)](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/atlas.html)
 
-### Как отличить равновесие от тишины?
+| Research question | Reproduce | Result |
+|---|---|---|
+| What can a single cell encode? | [Matrix](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0) · `python -B verify_all.py` | ALL BENCHMARKS VERIFIED |
+| How do states close into cycles? | [K-SCSL](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) · `python -B verify.py` | 54 equilibrium rows · 351 two-cycles |
+| Which claims can be tested? | [26 relations](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/blob/main/RELATIONS.md) · [8 predictions](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) | Arithmetic targets and experimental protocols |
+| Can ternary geometry support computation? | [PLEROMA-27 Ω v13.1](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/pleroma) | C++20 · Base-243 LUT |
 
-Два одинаковых встречных сигнала дают ноль. Если оба исчезнут, прибор снова покажет ноль. Какие ещё измерения помогут увидеть разницу? Этот вопрос связывает три направления моей работы.
+Основное предсказание 11D · sin²θ₂₃ = 6/11 ≈ 0,545455 · θ₂₃ ≈ 47,61° (верхний октант). Скрипт Matrix проверяет дробь. Нулевое приближение 3D-ячейки без 11D-башни · 1/2 (45°).
 
-| Направление | Что можно сделать |
-|---|---|
-| [Матрица Кретова 3.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0) | Собрать 27 адресов из трёх знаков, найти 13 пар и один центр. Это локальное ядро K-SCSL. |
-| [Самозамкнутая симплексная решётка Кретова](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice) | Проследить [Башню и Выворот](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/atlas.html), открыть [расчёты и таблицы](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/research/). |
-| [PLEROMA-27 Ω](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/) | Запустить троичную нейросеть в PyTorch и сравнить её с аналитическим решением на измерениях трёх кутритов. |
+[PLEROMA-27 Ω v13.1](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/tree/main/pleroma) · [Живая витрина](https://valentin-kretov.github.io/Kretov-Matrix-3.0/pleroma/docs/) · [Релиз v13.1.0](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/releases/tag/v13.1.0) · [Замеры](https://github.com/Valentin-Kretov/Kretov-Matrix-3.0/blob/main/pleroma/QA.md)
 
-### Research & code
+C++20 · Base-243 LUT · пять тритов на байт · 0 умножений в скалярном произведении LUT · model.p13 = 1 467 934 байта (1,47 МБ). На AMD EPYC 9V74 при 10 485 760 BPE-ID медиана AVX-512 Decode составила **135 847 ток/с в v13.1** и **192 525 ток/с в архивной серии v13.0**. Нагрузка на машину различалась. Замеры относятся к вычислительному ядру.
 
-I study balanced ternary geometry, graph spectra and online learning. Explore the [27-site cell](https://valentin-kretov.github.io/Kretov-Matrix-3.0/), read the [K-SCSL overview](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/en.html) or reproduce the [streaming AI experiments](https://github.com/Valentin-Kretov/Kretov-Self-Closing-Simplex-Lattice/tree/main/pleroma27/).
+**Мой принцип** — публиковать правило, входные данные и проверяемое следствие вместе. Читатель должен иметь возможность повторить опыт и указать, какое наблюдение изменило бы вывод.
 
-[ORCID](https://orcid.org/0009-0008-8133-6169) · [K-SCSL DOI](https://doi.org/10.5281/zenodo.25661656) · [Matrix DOI](https://doi.org/10.5281/zenodo.24959836)
+[3D](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/resonances/) · [Три кутрита](https://valentin-kretov.github.io/Kretov-Self-Closing-Simplex-Lattice/lab.html) · [ORCID](https://orcid.org/0009-0008-8133-6169) · [Zenodo · K-SCSL](https://doi.org/10.5281/zenodo.25661656) · [Zenodo · Matrix](https://doi.org/10.5281/zenodo.24959836) · [Хабр](https://habr.com/ru/articles/1123306/) · [VC](https://vc.ru/future/3342451-iskusstvennyj-intellekt-i-troichnaya-logika)
